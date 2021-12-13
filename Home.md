@@ -1,4 +1,4 @@
-Welcome to the Spotify-Python-Project wiki!
+Welcome to the Artistbook wiki!
 
 ***
 
