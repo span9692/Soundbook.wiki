@@ -1,4 +1,5 @@
 # Welcome to the Artistbook wiki!
+Artistbook is an application that allow artists to connect.
 
 # [User Stories](https://github.com/span9692/Spotify-Python-Project/wiki/User-Stories)
 
