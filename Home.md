@@ -2,7 +2,7 @@ Welcome to the Artistbook wiki!
 
 ***
 
-# [Features List]
+# [Features List](https://github.com/span9692/Spotify-Python-Project/wiki/Feature-List)
 List of Features
 
 ***
