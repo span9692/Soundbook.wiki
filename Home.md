@@ -1,7 +1,5 @@
 Welcome to the Artistbook wiki!
 
-***
-
 # [User Stories](https://github.com/span9692/Spotify-Python-Project/wiki/User-Stories)
 
 ***
