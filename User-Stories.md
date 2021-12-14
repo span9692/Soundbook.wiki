@@ -1,5 +1,6 @@
 # Project Manager
 ### Replace default README file
+**User Story**
 - [ ] As a Project Manager, I want to see a completed README file so that I can understand more about the project.
 
 **Acceptance Criteria**
@@ -7,10 +8,30 @@
 ***
 
 ### Replace default favicon file
+**User Story**
 - [ ] As a Project Manager, I want to see an updated favicon so that I can easily identify the application in a list of tabs.
 
 **Acceptance Criteria**
 - [ ] Favicon has been updated from the default icon provided by the project starter.
+***
+
+# Developer
+### Deploy for the first time
+**User Story**
+- [ ] As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.
+
+**Acceptance Criteria**
+- [ ] The cloned starter app has been deployed to Heroku.
+***
+
+### Create About Links on the Home Page
+**User Story**
+- [ ] As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project.
+
+**Acceptance Criteria**
+- [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of the application.
+***
+
 
 # Users
 ### Sign Up Functionality
