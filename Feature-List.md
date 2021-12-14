@@ -36,3 +36,7 @@
 7. Likes
    * Users can like any posts or comments visible to the user.
    * Users can unlike any posts or comments that they have previously liked.
+
+8. Photos
+   * Users can add photos to their profiles.
+   * Users can remove photos from their profiles.
