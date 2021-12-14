@@ -1,3 +1,17 @@
+# Project Manager
+### Replace default README file
+- [ ] As a Project Manager, I want to see a completed README file so that I can understand more about the project.
+
+**Acceptance Criteria**
+- [ ] Readme located at the root of the project has been updated with info from the wiki.
+***
+
+### Replace default favicon file
+- [ ] As a Project Manager, I want to see an updated favicon so that I can easily identify the application in a list of tabs.
+
+**Acceptance Criteria**
+- [ ] Favicon has been updated from the default icon provided by the project starter.
+
 # Users
 ### Sign Up Functionality
 **User Story**
