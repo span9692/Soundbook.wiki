@@ -15,7 +15,7 @@
 - [ ] Favicon has been updated from the default icon provided by the project starter.
 ***
 
-###Demo Login Functionality Complete
+### Demo Login Functionality Complete
 **User Story**
 - [ ] As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
 
@@ -42,7 +42,7 @@
 - [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of the application.
 ***
 
-###Error handing Complete
+### Error handing Complete
 **User Story**
 - [ ] As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
 
@@ -54,7 +54,7 @@
 ***
 
 
-###Auth Styling Complete
+### Auth Styling Complete
 **User Story**
 - [ ] As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided
 
@@ -89,7 +89,7 @@
 - [ ] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar. 
 ***
 
-###Logout Functionality Complete
+### Logout Functionality Complete
 **User Story**
 - [ ] As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
 
@@ -99,9 +99,6 @@
 - [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in 
 - [ ] The logged out user can log in with a separate account without issue. 
 ***
-
-
-
 
 ### Logout Functionality
 **User Story**
@@ -124,6 +121,7 @@
 - [ ] When clicking this button/link the user is automatically logged in as a Demo User (previously created for showing off the app) without the need to fill out the signup/login form. 
 - [ ] The user is redirected if they successfully completed the login form.
 ***
+
 # Songs
 ### 1. Create Song Functionality
 **User Story**
