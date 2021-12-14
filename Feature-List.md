@@ -2,25 +2,37 @@
 
 1. New Account Creation, Log In, Log Out
    * Users can sign up for an account.
-   * Users can't send messages without signing in.
-   * Users are redirected to the landing page on login.
-   * Users are redirected to the landing page on logout.
+   * Users can login if they have an existing account.
+   * Users are redirected to the splash page when they logout.
+   * Users are redirected to the home page when they login.
 
 2. User Profiles
-   * Users can create profiles that include a profile photo, name, location, instruments played, and genres played.
-   * Signed in users can edit any of their profile information.
-   * Signed in users can delete their profiles.
+   * Users information will be displayed on their profile page.
+   * Users can edit their profile information.
+   * Users can delete their profiles, which will, redirect them back to the splash page.
 
-3. Search
-Users can search for other users, filtering by genres, instruments, and distance radius from a user supplied zip code.
-Songs
-Signed in users can upload songs to their profiles.
-Signed in users can delete songs from their profiles.
-Users can play songs on user profiles.
-Messages
-Signed in users can send messages to other users.
-Signed in users can edit messages they have sent.
-Signed in users can delete messages they have sent.
-Likes
-Signed in users can like other user profiles to save them for later.
-Signed in users can unlike user profiles they have liked previously.
+3. Posts
+   * Users can create a post from their profile page or home page.
+   * Users can see their posts and their friends post on their profile page or home page.
+   * Users can edit any of their posts on their profile page or home page.
+   * Users can delete any of their posts on their profile page or home page.
+
+4. Comments
+   * Users can create a comment on a post created by themselves or any of their friends.
+   * Users can see all comments on a post that was created by them or any of their friends.
+   * Users can edit any comment they they posted.
+   * Users can delete any comment they they posted.
+
+### Bonus Features
+
+5. Search
+   * Users can search for other users.
+
+6. Messages
+   * Users can send private messages to other users.
+   * Users can edit messages they have sent.
+   * Users can delete messages they have sent.
+
+7. Likes
+   * Users can like any posts or comments visible to the user.
+   * Users can unlike any posts or comments that they have previously liked.
