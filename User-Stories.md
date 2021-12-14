@@ -139,3 +139,31 @@
 - [ ] A confirmation modal will appear to protect the User from accidentally deleting a comment.
 - [ ] After a comment is deleted, the page will re-render without the deleted comment.
 ***
+
+# Photos
+### Creating a Photo
+**User Story**
+- [ ] As a User, I want to create photos so all my friends can see them.
+
+**Acceptance Criteria**
+- [ ] There is a button in your profile page that allows the User to add a photo.
+***
+
+### Reading Photo
+**User Story**
+- [ ] As a User, I want to be able to see all the photos so I can see stay connected with my friends.
+
+**Acceptance Criteria**
+- [ ] When a User is logged in, they can see the photos on the side of each User's profile.
+- [ ] A User can click on the photos tab in on their profile page to see all the profiles they have uploaded.
+***
+
+### Deleting Photos
+**User Story**
+- [ ] As a Logged In User, I want to be able to delete my photos so no one can see them anymore. 
+
+**Acceptance Criteria**
+- [ ] A User is able to go to any of their photos and click on a button to delete it.
+- [ ] A confirmation modal will appear to protect the User from accidentally deleting a photo.
+- [ ] After a photo is deleted, the page will re-render without the deleted photo.
+***
