@@ -2,15 +2,16 @@
 
 1. New Account Creation, Log In, Log Out
    * Users can sign up for an account.
-  * Users can't send messages without signing in.
-* Users are redirected to the landing page on login.
-* Users are redirected to the landing page on logout.
+   * Users can't send messages without signing in.
+   * Users are redirected to the landing page on login.
+   * Users are redirected to the landing page on logout.
 
 2. User Profiles
-Users can create profiles that include a profile photo, name, location, instruments played, and genres played.
-Signed in users can edit any of their profile information.
-Signed in users can delete their profiles.
-Search
+   * Users can create profiles that include a profile photo, name, location, instruments played, and genres played.
+   * Signed in users can edit any of their profile information.
+   * Signed in users can delete their profiles.
+
+3. Search
 Users can search for other users, filtering by genres, instruments, and distance radius from a user supplied zip code.
 Songs
 Signed in users can upload songs to their profiles.
